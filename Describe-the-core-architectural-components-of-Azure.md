@@ -1,4 +1,4 @@
-# Describe the core architectural components of Azure
+
 
 1. Azure Regions
 Azure is available in multiple geographic regions across the globe. Each region is made up of one or more data centers, deployed within a specific geographic area. Regions allow users to deploy services close to their users, improving performance and meeting data residency requirements.
